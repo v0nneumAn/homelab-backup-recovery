@@ -1,0 +1,8 @@
+# Illustrative alias; verify and pin the host key before provisioning.
+Host backup
+    HostName backup.example.com
+    Port 22
+    User restic
+    IdentityFile /root/.ssh/id_ed25519_restic
+    StrictHostKeyChecking yes
+    UserKnownHostsFile /root/.ssh/known_hosts

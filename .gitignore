@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Environment, credentials, and key material
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.pub
+*.crt
+*.cer
+*.p12
+*.pfx
+*restic-password*
+
+# Local host trust and authorization files
+known_hosts
+authorized_keys
+
+# Local verification artifacts
+.verification/
+.tmp/
+
+# OS
+.DS_Store
